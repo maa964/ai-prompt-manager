@@ -1,0 +1,5 @@
+bin/
+logs/prompts.jsonl
+*.test
+claude.md
+roadmap.md
